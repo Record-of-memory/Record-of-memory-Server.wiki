@@ -1,1 +1,1 @@
-Welcome to the Record-of-memory-Server wiki!
+## 하고 싶은 것들 다 해보는 우리들의 위클리 회고
